@@ -1,0 +1,55 @@
+{
+  "outfits": [
+    {
+      "name": "kurta",
+      "category": "eastern",
+      "color": "white",
+      "season": "summer",
+      "occasion": "casual",
+      "image_url": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400"
+    },
+    {
+      "name": "shalwar kameez",
+      "category": "eastern",
+      "color": "blue",
+      "season": "summer",
+      "occasion": "casual",
+      "image_url": "https://images.unsplash.com/photo-1604671801908-6f0c6a092c05?w=400"
+    }
+  ],
+  "recently_worn": [
+    {
+      "name": "shalwar kameez",
+      "category": "eastern",
+      "color": "pinl",
+      "season": "summer",
+      "occasion": "casual",
+      "image_url": "https://www.pinterest.com/pin/916341855447567844/"
+    },
+    {
+      "name": "shalwar kameez",
+      "category": "eastern",
+      "color": "pinl",
+      "season": "summer",
+      "occasion": "casual",
+      "image_url": "https://www.pinterest.com/pin/916341855447567844/"
+    },
+    {
+      "name": "black jeans",
+      "category": "western",
+      "color": "black",
+      "season": "all",
+      "occasion": "casual",
+      "image_url": "https://via.placeholder.com/200"
+    },
+    {
+      "name": "shalwar kameez",
+      "category": "eastern",
+      "color": "black + green +pink",
+      "season": "summer",
+      "occasion": "casual",
+      "image_url": "https://via.placeholder.com/200"
+    }
+  ],
+  "weekly_plan": []
+}
